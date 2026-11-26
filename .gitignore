@@ -1,0 +1,44 @@
+# macOS / Windows
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office / WPS temp lock files
+~$*.docx
+~$*.pptx
+~$*.xlsx
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# MATLAB
+*.asv
+*.m~
+slprj/
+*.mex*
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.nav
+*.out
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+
+# Large raw textbooks should stay outside this shared repo
+*.pdf
+!03_simulation/figures/*.pdf
+!04_slides/**/*.pdf
+!05_report/**/*.pdf
