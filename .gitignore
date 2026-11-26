@@ -37,8 +37,9 @@ slprj/
 *.toc
 *.vrb
 
-# Large raw textbooks should stay outside this shared repo
+# Large raw textbooks should stay outside this shared repo (except curated ref/)
 *.pdf
+!ref/*.pdf
 !03_simulation/figures/*.pdf
 !04_slides/**/*.pdf
 !05_report/**/*.pdf
