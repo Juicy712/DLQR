@@ -1,5 +1,6 @@
 # 02_theory — 理论推导（2 人：成员 A + 成员 B）
 
+- **详细宏观分工与教材参考指南**：见 [division_of_labor.md](./division_of_labor.md)
 - **截止日期**：2026-12-06
 - **主教材**：Lewis et al., *Optimal Control* (3rd ed., 2012)
 - **PDF 页码换算红线**：工作区教材 PDF（共 549 页）**`PDF 页码 = 原书页码 + 9`**（目录在 PDF pp. 5–7）。
