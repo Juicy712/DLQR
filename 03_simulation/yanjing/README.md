@@ -4,7 +4,7 @@
 
 ## 从本目录复现
 
-在 `03_simulation/plus/` 打开终端。Python 3.10+；例如使用 conda：
+在 `03_simulation/yanjing/` 打开终端。Python 3.10+；例如使用 conda：
 
 ```powershell
 conda create -n dlqr-plus python=3.12 -y
